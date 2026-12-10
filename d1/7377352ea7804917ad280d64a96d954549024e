@@ -1,0 +1,22 @@
+lib/vonage/keys.rb
+  s_2394592d88f4cb::t_540b9b065b6d05 40
+test/vonage/video/web_socket_test.rb
+  s_2394592d88f4cb::t_85f9d7c24e219b 44
+  s_2394592d88f4cb::t_32d324b5a9461a 68
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "d17377352ea7804917ad280d64a96d954549024e",
+  "prompts": {},
+  "sessions": {
+    "s_2394592d88f4cb": {
+      "agent_id": {
+        "tool": "kiro",
+        "id": "sess_427ac4d0-40c1-4ae2-8fa9-5dbd9141897e",
+        "model": "auto"
+      },
+      "human_author": "Toni Padilla <toni.padilla@vonage.com>"
+    }
+  }
+}
